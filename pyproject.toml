@@ -1,0 +1,21 @@
+[project]
+name = "monetize-my-life"
+version = "0.1.0"
+description = "AI monetization strategist and execution partner — powered by Google Antigravity SDK"
+readme = "README.md"
+authors = [
+    { name = "Nik Nichols", email = "nik@vizionikmedia.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "google-antigravity>=0.1.1",
+    "pydantic>=2.13.4",
+    "python-dotenv>=1.2.2",
+]
+
+[project.scripts]
+monetize = "monetize_my_life.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.11.16,<0.12.0"]
+build-backend = "uv_build"
